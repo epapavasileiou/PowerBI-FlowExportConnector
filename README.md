@@ -16,13 +16,13 @@ It enables users to initiate workflows and transfer report data directly from Po
 
 ### Report Integration
 
-![Product Preview](preview.png)
+![Product Preview](Preview.png)
 
 The custom visual provides a dedicated export action directly within the Power BI report.
 
 ### Workflow Configuration
 
-![Visual Configuration](configuration.png)
+![Visual Configuration](Configuration.png)
 
 The workflow endpoint can be configured through the Power BI formatting pane without modifying the source code.
 
