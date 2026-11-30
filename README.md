@@ -12,6 +12,22 @@ Power BI Flow Export Connector is a custom Power BI visual designed to bridge th
 
 It enables users to initiate workflows and transfer report data directly from Power BI to Power Automate, transforming dashboards from passive reporting tools into actionable business interfaces.
 
+## Product Demonstration
+
+### Report Integration
+
+![Product Preview](preview.png)
+
+The custom visual provides a dedicated export action directly within the Power BI report.
+
+### Workflow Configuration
+
+![Visual Configuration](configuration.png)
+
+The workflow endpoint can be configured through the Power BI formatting pane without modifying the source code.
+
+*Demonstration using synthetic data. Live workflow execution is not demonstrated.*
+
 ## Key Features
 
 - Direct data export from Power BI reports
